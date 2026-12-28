@@ -8,6 +8,7 @@ This snapshot preserves the original tools and tests layout. Shared Python impor
 
 ## Primary tools
 
+- [collision_tree.py](tools/collision_tree.py): finds and checks records in any block of data, answers "is this point solid?" and line tests as the game does, and builds new records from convex bodies (`--test` checks itself)
 - [build_c18_collision_test.py](tools/build_c18_collision_test.py)
 - [ec_collision.py](tools/ec_collision.py)
 - [ec_collision_alignment.py](tools/ec_collision_alignment.py)
